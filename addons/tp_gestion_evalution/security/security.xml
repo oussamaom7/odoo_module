@@ -1,0 +1,9 @@
+<odoo>
+    <record id="tp_gestion_evalution.group_teacher" model="res.groups">
+        <field name="name">Enseignant</field>
+    </record>
+
+    <record id="tp_gestion_evalution.group_student" model="res.groups">
+        <field name="name">Étudiant</field>
+    </record>
+</odoo>

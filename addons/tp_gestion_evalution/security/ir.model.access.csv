@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_evaluation_teacher,evaluation.teacher,model_evaluation_evaluation,tp_gestion_evalution.group_teacher,1,1,1,1
+access_note_teacher,note.teacher,model_evaluation_note,tp_gestion_evalution.group_teacher,1,1,1,1
+access_note_student,note.student,model_evaluation_note,tp_gestion_evalution.group_student,1,0,0,0
+access_evaluation_admin,evaluation.admin,model_evaluation_evaluation,base.group_system,1,1,1,1
+access_note_admin,note.admin,model_evaluation_note,base.group_system,1,1,1,1

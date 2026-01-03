@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <!-- Project List View -->
+        <record id="project_view_tree" model="ir.ui.view">
+            <field name="name">Project List</field>
+            <field name="model">tp_gestion_projets.project</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name"/>
+                    <field name="status"/>
+                    <field name="start_date"/>
+                    <field name="end_date"/>
+                </tree>
+            </field>
+        </record>
+
+        <!-- Project Form View -->
+        <record id="project_view_form" model="ir.ui.view">
+            <field name="name">Project Form</field>
+            <field name="model">tp_gestion_projets.project</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <h1>
+                            <field name="name"/>
+                        </h1>
+                        <group>
+                            <group>
+                                <field name="start_date"/>
+                                <field name="end_date"/>
+                                <field name="status"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Description">
+                                <field name="description"/>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <!-- Action for Projects -->
+        <record id="action_project" model="ir.actions.act_window">
+            <field name="name">Projects</field>
+            <field name="res_model">tp_gestion_projets.project</field>
+            <field name="view_mode">tree,form</field>
+            <field name="help" type="html">
+                <p class="o_view_nocontent_smiling_face">
+                    Create your first project!
+                </p>
+            </field>
+        </record>
+
+        <!-- Menu Item -->
+        <menuitem id="menu_project_root" name="Project Management"/>
+        <menuitem id="menu_project" name="Projects" parent="menu_project_root" action="action_project"/>
+    </data>
+</odoo>

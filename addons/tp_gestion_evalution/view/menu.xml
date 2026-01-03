@@ -1,0 +1,23 @@
+<odoo>
+    <menuitem 
+        id="menu_evaluation_root" 
+        name="Évaluations" 
+        sequence="10"
+    />
+
+    <menuitem
+        id="menu_evaluation"
+        name="Gestion des Évaluations"
+        parent="menu_evaluation_root"
+        action="action_evaluation"
+        sequence="1"
+    />
+
+    <menuitem
+        id="menu_notes"
+        name="Notes et Commentaires"
+        parent="menu_evaluation_root"
+        action="action_note"
+        sequence="2"
+    />
+</odoo>

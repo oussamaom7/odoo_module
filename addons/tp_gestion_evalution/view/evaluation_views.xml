@@ -1,0 +1,42 @@
+<odoo>
+    <record id="view_evaluation_tree" model="ir.ui.view">
+        <field name="name">evaluation.tree</field>
+        <field name="model">evaluation.evaluation</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="matiere"/>
+                <field name="date"/>
+                <field name="coefficient"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_evaluation_form" model="ir.ui.view">
+        <field name="name">evaluation.form</field>
+        <field name="model">evaluation.evaluation</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="matiere"/>
+                        <field name="date"/>
+                        <field name="coefficient"/>
+                    </group>
+                    <notebook>
+                        <page string="Notes">
+                            <field name="note_ids"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_evaluation" model="ir.actions.act_window">
+        <field name="name">Évaluations</field>
+        <field name="res_model">evaluation.evaluation</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>
